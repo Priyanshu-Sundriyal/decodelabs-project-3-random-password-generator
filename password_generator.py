@@ -1,17 +1,6 @@
 """
 Random Password Generator
 Project 3 - DecodeLabs Python Programming Internship (Batch 2026)
-
-Asks the user for a password length and generates a random, complex password
-made of letters and numbers, with optional special characters.
-
-Key skills: importing modules (random, secrets, string) and string manipulation.
-
-Security note:
-    The standard `random.choice()` uses a predictable pseudo-random generator
-    (Mersenne Twister), which is not suitable for passwords. This program uses
-    the `secrets` module (and `random.SystemRandom`) instead, which draw from
-    the operating system's cryptographically secure random source.
 """
 
 import random
@@ -56,10 +45,6 @@ def ask_yes_no(question: str) -> bool:
 def generate_password(length: int, use_special: bool = False) -> str:
     """
     Generate a random password of the given length.
-
-    The password is guaranteed to contain at least one lowercase letter,
-    one uppercase letter and one digit (plus one special character if
-    `use_special` is True).
     """
     # Each required category contributes at least one character.
     categories = [string.ascii_lowercase, string.ascii_uppercase, string.digits]
