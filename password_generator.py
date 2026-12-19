@@ -83,7 +83,6 @@ def main() -> None:
 
     print("\nYour generated password:")
     print(f"  {password}")
-    print("\nTip: store it in a password manager and never reuse it across sites.")
 
 
 if __name__ == "__main__":
