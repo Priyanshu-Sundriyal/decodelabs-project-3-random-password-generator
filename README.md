@@ -46,7 +46,3 @@ Your generated password:
 ## Why `secrets` instead of `random`?
 
 Python's `random.choice()` is a pseudo-random generator and its output can be predicted if enough values are observed. The `secrets` module uses the operating system's secure random source, which is the right choice for passwords and tokens.
-
-## Author
-
-Built as part of the DecodeLabs Industrial Training program.
